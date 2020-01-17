@@ -5,9 +5,11 @@ PlanB is based in plen2 robot, implemented witch servo brackets. The parts are 3
 
 The parts were created with solidwork 2012.
 
+![](https://github.com/fernandofilipuzzi-hdcm/planb/blob/master/img/current_state.png)
+
 The current state is showing in the following image.
 
-![center](https://github.com/fernandofilipuzzi-hdcm/planb/tree/master/img/current_state.png?raw=true)
+![](https://github.com/fernandofilipuzzi-hdcm/planb/tree/master/img/current_state_print3d.jpg)
 
 
-<img src="https://github.com/fernandofilipuzzi-hdcm/planb/tree/master/img/current_state_print3d.jpg" width="200">
+
