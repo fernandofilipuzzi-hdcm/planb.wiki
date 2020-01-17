@@ -9,7 +9,7 @@ The parts were created with solidwork 2012.
 
 The current state is showing in the following image.
 
-![](https://github.com/fernandofilipuzzi-hdcm/planb/tree/master/img/current_state_print3d.jpg)
+<img src='https://github.com/fernandofilipuzzi-hdcm/planb/blob/master/img/current_state_print3d.jpg'  width="200"/>
 
 
 
